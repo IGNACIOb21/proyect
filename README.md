@@ -1,0 +1,2 @@
+# proyect
+git del proyecto
